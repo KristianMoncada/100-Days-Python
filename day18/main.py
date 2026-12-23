@@ -13,5 +13,14 @@ timmy.color("red")
 
 timmy.forward(100.0)
 
+# Create a dashed line
+
+for i in range(50):
+    timmy.forward(10)
+    timmy.penup()
+    timmy.forward(10)
+    timmy.pendown()
+    timmy.forward(10)
+
 screen.exitonclick()
 
